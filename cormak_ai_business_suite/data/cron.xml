@@ -1,0 +1,1 @@
+<odoo noupdate="1"><record id="cron_cormak_images" model="ir.cron"><field name="name">Cormak: process image generations</field><field name="model_id" ref="model_cormak_image_generation"/><field name="state">code</field><field name="code">model._cron_process()</field><field name="interval_number">1</field><field name="interval_type">minutes</field></record></odoo>

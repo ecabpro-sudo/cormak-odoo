@@ -1,0 +1,1 @@
+<odoo><record id="cormak_image_company_rule" model="ir.rule"><field name="name">Cormak image generations by company</field><field name="model_id" ref="model_cormak_image_generation"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record></odoo>

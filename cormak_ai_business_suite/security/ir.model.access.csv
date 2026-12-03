@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cormak_image_admin,cormak.image.generation admin,model_cormak_image_generation,base.group_system,1,1,1,1
