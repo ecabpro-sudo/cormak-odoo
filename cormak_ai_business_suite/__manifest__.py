@@ -1,8 +1,8 @@
 {
-    'name': 'Cormak AI Product Images',
+    'name': 'Cormak AI Product Images (Experimental)',
     'version': '19.0.0.1.0',
     'category': 'Productivity',
-    'summary': 'Create product images with Cormak AI',
+    'summary': 'Experimental product image generation with Cormak',
     'author': 'Cormak',
     'website': 'https://cormak.app',
     'license': 'LGPL-3',

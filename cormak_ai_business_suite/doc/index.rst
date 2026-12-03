@@ -1,5 +1,9 @@
-Cormak AI Product Images
-========================
+Cormak AI Product Images — Experimental
+========================================
+
+This experimental test release has not been verified end to end with an
+authenticated generation and real billing. Do not rely on it for production
+workflows. Image generation has no API-enforced price cap.
 
 Create product imagery with Cormak from an Odoo product. An administrator
 enters a prompt, checks the estimated credit cost and confirms a generation.
