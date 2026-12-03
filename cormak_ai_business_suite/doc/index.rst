@@ -1,4 +1,4 @@
-Cormak AI Product Images — Experimental
+Cormak AI Product Images - Experimental
 ========================================
 
 This experimental test release has not been verified end to end with an
